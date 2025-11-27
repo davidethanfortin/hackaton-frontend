@@ -1,0 +1,5 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #0f172a; color: #e2e8f0 }
+button { background: #22c55e; border: none; padding: 8px 12px; border-radius: 6px; cursor: pointer }
+textarea { background: #0b1220; color: #e2e8f0; border: 1px solid #1f2937 }
+input { background: #0b1220; color: #e2e8f0; border: 1px solid #1f2937 }
